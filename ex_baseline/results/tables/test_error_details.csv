@@ -1,0 +1,49 @@
+image,image_name,error_type,class_id,class_name,confidence,iou_threshold
+/content/helmet_dataset_clean/test/images/123_jpg.rf.5a154118003a885d57a06ae800bdf6ba.jpg,123_jpg.rf.5a154118003a885d57a06ae800bdf6ba.jpg,FN,1,no helmet,,0.5
+/content/helmet_dataset_clean/test/images/145_jpg.rf.b0d697018285d2bf186b1096a6595054.jpg,145_jpg.rf.b0d697018285d2bf186b1096a6595054.jpg,FP,0,helmet,0.9030516743659973,0.5
+/content/helmet_dataset_clean/test/images/145_jpg.rf.b0d697018285d2bf186b1096a6595054.jpg,145_jpg.rf.b0d697018285d2bf186b1096a6595054.jpg,FP,1,no helmet,0.6153935194015503,0.5
+/content/helmet_dataset_clean/test/images/150_jpg.rf.da56258e8812131fbb69ea79ce9f6e5e.jpg,150_jpg.rf.da56258e8812131fbb69ea79ce9f6e5e.jpg,FP,0,helmet,0.6116071343421936,0.5
+/content/helmet_dataset_clean/test/images/155_jpg.rf.73af9808884d8ade2edcce8fb960281e.jpg,155_jpg.rf.73af9808884d8ade2edcce8fb960281e.jpg,FP,0,helmet,0.7208118438720703,0.5
+/content/helmet_dataset_clean/test/images/155_jpg.rf.73af9808884d8ade2edcce8fb960281e.jpg,155_jpg.rf.73af9808884d8ade2edcce8fb960281e.jpg,FP,1,no helmet,0.3755069673061371,0.5
+/content/helmet_dataset_clean/test/images/155_jpg.rf.73af9808884d8ade2edcce8fb960281e.jpg,155_jpg.rf.73af9808884d8ade2edcce8fb960281e.jpg,FP,0,helmet,0.27527448534965515,0.5
+/content/helmet_dataset_clean/test/images/163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,FP,0,helmet,0.6844240427017212,0.5
+/content/helmet_dataset_clean/test/images/163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,FP,0,helmet,0.4469473958015442,0.5
+/content/helmet_dataset_clean/test/images/163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,FN,0,helmet,,0.5
+/content/helmet_dataset_clean/test/images/163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,FN,0,helmet,,0.5
+/content/helmet_dataset_clean/test/images/163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,FN,0,helmet,,0.5
+/content/helmet_dataset_clean/test/images/163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,FN,0,helmet,,0.5
+/content/helmet_dataset_clean/test/images/163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,FN,0,helmet,,0.5
+/content/helmet_dataset_clean/test/images/163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,FN,1,no helmet,,0.5
+/content/helmet_dataset_clean/test/images/163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,163_jpg.rf.0c741ddee39d9e1a714bd6c4c3f99738.jpg,FN,1,no helmet,,0.5
+/content/helmet_dataset_clean/test/images/166_jpg.rf.cc0b50ab88b39a55460012ad9c7d6b8e.jpg,166_jpg.rf.cc0b50ab88b39a55460012ad9c7d6b8e.jpg,FN,1,no helmet,,0.5
+/content/helmet_dataset_clean/test/images/167_jpg.rf.386baa5f997bbde11847a5a07842f944.jpg,167_jpg.rf.386baa5f997bbde11847a5a07842f944.jpg,FP,0,helmet,0.6208710670471191,0.5
+/content/helmet_dataset_clean/test/images/167_jpg.rf.386baa5f997bbde11847a5a07842f944.jpg,167_jpg.rf.386baa5f997bbde11847a5a07842f944.jpg,FP,1,no helmet,0.613189697265625,0.5
+/content/helmet_dataset_clean/test/images/169_jpg.rf.3a9e7e9a9d2a3a28bc9d1258a9eead1b.jpg,169_jpg.rf.3a9e7e9a9d2a3a28bc9d1258a9eead1b.jpg,FP,0,helmet,0.8918375372886658,0.5
+/content/helmet_dataset_clean/test/images/176_jpg.rf.7b758edb14928b437d6fcb207791456f.jpg,176_jpg.rf.7b758edb14928b437d6fcb207791456f.jpg,FP,0,helmet,0.8417125940322876,0.5
+/content/helmet_dataset_clean/test/images/184_jpg.rf.9238759862b2318ca2bcaab8e301a5b9.jpg,184_jpg.rf.9238759862b2318ca2bcaab8e301a5b9.jpg,FP,0,helmet,0.6553272008895874,0.5
+/content/helmet_dataset_clean/test/images/208_jpg.rf.4501f0965a654a0d82b933ab7e6eb515.jpg,208_jpg.rf.4501f0965a654a0d82b933ab7e6eb515.jpg,FN,1,no helmet,,0.5
+/content/helmet_dataset_clean/test/images/317_jpg.rf.be498372a7bd06a8ede225fee9f9f78c.jpg,317_jpg.rf.be498372a7bd06a8ede225fee9f9f78c.jpg,FP,1,no helmet,0.6114227771759033,0.5
+/content/helmet_dataset_clean/test/images/36_jpg.rf.ca9d1b5d396b462d73ee642c08958dbc.jpg,36_jpg.rf.ca9d1b5d396b462d73ee642c08958dbc.jpg,FN,0,helmet,,0.5
+/content/helmet_dataset_clean/test/images/408_jpg.rf.2774e9e0a291e60d7e03ac47611c3c62.jpg,408_jpg.rf.2774e9e0a291e60d7e03ac47611c3c62.jpg,FP,0,helmet,0.600975751876831,0.5
+/content/helmet_dataset_clean/test/images/42_jpg.rf.f7c3b699f1dcf6424e83319203487177.jpg,42_jpg.rf.f7c3b699f1dcf6424e83319203487177.jpg,FP,0,helmet,0.5977264046669006,0.5
+/content/helmet_dataset_clean/test/images/42_jpg.rf.f7c3b699f1dcf6424e83319203487177.jpg,42_jpg.rf.f7c3b699f1dcf6424e83319203487177.jpg,FP,0,helmet,0.5408807396888733,0.5
+/content/helmet_dataset_clean/test/images/43_jpg.rf.a1971d0bfff64d005e454d57d23a2aba.jpg,43_jpg.rf.a1971d0bfff64d005e454d57d23a2aba.jpg,FN,0,helmet,,0.5
+/content/helmet_dataset_clean/test/images/487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,FP,0,helmet,0.7230599522590637,0.5
+/content/helmet_dataset_clean/test/images/487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,FP,1,no helmet,0.6983375549316406,0.5
+/content/helmet_dataset_clean/test/images/487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,FP,0,helmet,0.43929460644721985,0.5
+/content/helmet_dataset_clean/test/images/487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,FP,0,helmet,0.40054166316986084,0.5
+/content/helmet_dataset_clean/test/images/487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,FP,0,helmet,0.3920872211456299,0.5
+/content/helmet_dataset_clean/test/images/487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,487_jpg.rf.14c7085aee7517425fd9807fdc732a37.jpg,FN,0,helmet,,0.5
+/content/helmet_dataset_clean/test/images/5_jpg.rf.db44a1c7aa7a6e9bee79a4c3639ee100.jpg,5_jpg.rf.db44a1c7aa7a6e9bee79a4c3639ee100.jpg,FN,0,helmet,,0.5
+/content/helmet_dataset_clean/test/images/60_jpg.rf.1aa20045dd066ede310e15935cee9517.jpg,60_jpg.rf.1aa20045dd066ede310e15935cee9517.jpg,FP,0,helmet,0.6802955865859985,0.5
+/content/helmet_dataset_clean/test/images/60_jpg.rf.1aa20045dd066ede310e15935cee9517.jpg,60_jpg.rf.1aa20045dd066ede310e15935cee9517.jpg,FP,0,helmet,0.647038459777832,0.5
+/content/helmet_dataset_clean/test/images/60_jpg.rf.1aa20045dd066ede310e15935cee9517.jpg,60_jpg.rf.1aa20045dd066ede310e15935cee9517.jpg,FP,0,helmet,0.5873938202857971,0.5
+/content/helmet_dataset_clean/test/images/60_jpg.rf.1aa20045dd066ede310e15935cee9517.jpg,60_jpg.rf.1aa20045dd066ede310e15935cee9517.jpg,FP,0,helmet,0.49290966987609863,0.5
+/content/helmet_dataset_clean/test/images/639_jpg.rf.b1c58358acb2b28750bc63fd5c9a9072.jpg,639_jpg.rf.b1c58358acb2b28750bc63fd5c9a9072.jpg,FP,1,no helmet,0.740281879901886,0.5
+/content/helmet_dataset_clean/test/images/78_jpg.rf.0eab848cb5dd3556df1fa357db027dd4.jpg,78_jpg.rf.0eab848cb5dd3556df1fa357db027dd4.jpg,FN,0,helmet,,0.5
+/content/helmet_dataset_clean/test/images/7_jpg.rf.95878d4102b97531727b39ae141454c0.jpg,7_jpg.rf.95878d4102b97531727b39ae141454c0.jpg,FP,0,helmet,0.5889288187026978,0.5
+/content/helmet_dataset_clean/test/images/814_jpg.rf.bbed011bd212be02a722e19f9462d095.jpg,814_jpg.rf.bbed011bd212be02a722e19f9462d095.jpg,FP,1,no helmet,0.7878320217132568,0.5
+/content/helmet_dataset_clean/test/images/822_jpg.rf.a87d1a0b357c4af59dd11949efe78aa3.jpg,822_jpg.rf.a87d1a0b357c4af59dd11949efe78aa3.jpg,FP,0,helmet,0.344855934381485,0.5
+/content/helmet_dataset_clean/test/images/927_jpg.rf.f1c4e28214745a46e9010fc17728246d.jpg,927_jpg.rf.f1c4e28214745a46e9010fc17728246d.jpg,FP,1,no helmet,0.502434492111206,0.5
+/content/helmet_dataset_clean/test/images/931_jpg.rf.cdae11ed2d41c513bcc90a6e9d8b20ca.jpg,931_jpg.rf.cdae11ed2d41c513bcc90a6e9d8b20ca.jpg,FP,0,helmet,0.8843382596969604,0.5
+/content/helmet_dataset_clean/test/images/937_jpg.rf.e8503e664dd4f5e7eb17c3396f869e12.jpg,937_jpg.rf.e8503e664dd4f5e7eb17c3396f869e12.jpg,FP,0,helmet,0.9336034655570984,0.5

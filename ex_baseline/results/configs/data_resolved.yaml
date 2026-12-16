@@ -1,0 +1,8 @@
+path: /content/helmet_dataset_clean
+train: /content/helmet_dataset_clean/train/images
+val: /content/helmet_dataset_clean/valid/images
+test: /content/helmet_dataset_clean/test/images
+nc: 2
+names:
+  0: helmet
+  1: no helmet

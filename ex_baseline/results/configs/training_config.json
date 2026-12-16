@@ -1,0 +1,21 @@
+{
+  "model": "yolov8s.pt",
+  "epochs": 50,
+  "imgsz": 640,
+  "batch": 16,
+  "patience": 20,
+  "workers": 2,
+  "seed": 42,
+  "optimizer": "auto",
+  "lr0": 0.01,
+  "weight_decay": 0.0005,
+  "cos_lr": true,
+  "close_mosaic": 10,
+  "amp": true,
+  "plots": true,
+  "save": true,
+  "device": 0,
+  "project": "/content/Helmet_Detection/results/training",
+  "name": "yolov8s_helmet",
+  "exist_ok": true
+}

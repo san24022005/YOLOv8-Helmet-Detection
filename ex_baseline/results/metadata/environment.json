@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-15T17:05:33",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "ultralytics": "8.4.239",
+  "torch": "2.14.1+cu130",
+  "cuda_available": true,
+  "cuda_version": "13.0",
+  "gpu": "Tesla T4",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "opencv": "4.14.0"
+}

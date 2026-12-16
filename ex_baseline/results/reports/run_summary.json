@@ -1,0 +1,43 @@
+{
+  "model": "YOLOv8s",
+  "weights_initial": "yolov8s.pt",
+  "best_weights": "/content/Helmet_Detection/models/best.pt",
+  "last_weights": "/content/Helmet_Detection/models/last.pt",
+  "dataset_yaml_original": "/content/helmet_dataset_clean/data.yaml",
+  "dataset_yaml_resolved": "/content/Helmet_Detection/configs/data_resolved.yaml",
+  "training_config": {
+    "model": "yolov8s.pt",
+    "epochs": 50,
+    "imgsz": 640,
+    "batch": 16,
+    "patience": 20,
+    "workers": 2,
+    "seed": 42,
+    "optimizer": "auto",
+    "lr0": 0.01,
+    "weight_decay": 0.0005,
+    "cos_lr": true,
+    "close_mosaic": 10,
+    "amp": true,
+    "plots": true,
+    "save": true,
+    "device": 0,
+    "project": "/content/Helmet_Detection/results/training",
+    "name": "yolov8s_helmet",
+    "exist_ok": true
+  },
+  "training_run_dir": "/content/Helmet_Detection/results/training/yolov8s_helmet",
+  "test_metrics": {
+    "precision": 0.8021464009767474,
+    "recall": 0.8852630808112909,
+    "mAP50": 0.8630466813299789,
+    "mAP50_95": 0.6259009417047344
+  },
+  "error_counts": {
+    "FP": 33,
+    "FN": 15,
+    "images_with_errors": 27,
+    "test_images": 117
+  },
+  "completed_at": "2026-12-15T17:27:50"
+}

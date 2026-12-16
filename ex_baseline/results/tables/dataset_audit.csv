@@ -1,0 +1,4 @@
+split,images,missing_label_images,invalid_label_lines,valid_boxes
+train,566,0,0,633
+val,117,0,0,136
+test,117,0,0,130
