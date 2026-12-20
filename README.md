@@ -5,7 +5,38 @@
 Đồ án phát triển hệ thống phát hiện đối tượng để phân biệt người đội mũ bảo hiểm (`helmet`) và người không đội mũ bảo hiểm (`no helmet`) trong ảnh.
 
 ## Thu thập dữ liệu
+### Nguồn dữ liệu
+Nhóm sử dụng bộ dữ liệu Helmet and No Helmet Detection được công bố trên nền tảng Roboflow Universe.
 
+Tên dự án: helmet-no-helmet-detection-y1g4q
+
+Nguồn: Roboflow Universe
+
+Phiên bản: Version 3
+
+Giấy phép: MIT
+
+Định dạng nhãn: YOLO
+
+Số lượng lớp: 2 lớp đối tượng.
+### Các lớp đối tượng
+Mã lớp
+
+Tên lớp
+
+Ý nghĩa
+
+0
+
+helmet
+
+Người đội mũ bảo hiểm
+
+1
+
+no helmet
+
+Người không đội mũ bảo hiểm
 ## Khảo sát dữ liệu
 
 ## Huấn luyên mô hình baseline
