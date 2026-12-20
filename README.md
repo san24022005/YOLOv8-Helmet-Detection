@@ -149,7 +149,7 @@ Qua quá trình khảo sát, nhóm xác định bộ dữ liệu có 800 hình �
 Tuy nhiên, dữ liệu ban đầu tồn tại hai định dạng nhãn Bounding Box và Polygon. Do đó, nhóm cần thực hiện chuyển đổi Polygon sang Bounding Box, thống nhất định dạng YOLO Detection và kiểm định lại chất lượng nhãn trước khi bàn giao cho giai đoạn huấn luyện mô hình.
 
 
-## Huấn luyên mô hình baseline
+## Xây dựng, Huấn luyện và đánh giá mô hình baseline
 
 ### Trách nhiệm cá nhân
 
